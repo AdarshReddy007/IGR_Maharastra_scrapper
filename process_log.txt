@@ -1,0 +1,3 @@
+[2025-08-19 18:10:53] 🤖 Solving CAPTCHA with Capsolver...
+[2025-08-19 18:10:53]    - Preprocessing image: captcha_new.png
+[2025-08-19 18:10:56]    ✅ Captcha solved: 'dtAkQ9'

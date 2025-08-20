@@ -1,0 +1,11 @@
+requests
+playwright
+selenium
+webdriver-manager
+Pillow
+python-dotenv
+lxml
+selenium-wire
+google-generativeai
+google-cloud-pubsub
+google-auth

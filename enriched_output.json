@@ -1,0 +1,42 @@
+{
+  "document_type": "Sale Deed",
+  "registration_number": "Serial No. 12918, Volume 3, Page 1",
+  "doc_reg_no": "BD19-12918-2021",
+  "executed_on": "2021-11-09",
+  "registered_on": "2021-11-12",
+  "consideration_amount": 3000000.0,
+  "market_value": 2987650.21,
+  "stamp_duty": 173800.0,
+  "registration_fee": 30000.0,
+  "property": {
+    "flat_number": "1002",
+    "floor": "10",
+    "wing": "Wing-A",
+    "building_name": "Shri Ganesh Apartment",
+    "cts_number": "931",
+    "location": "Shri Ganesh Apartment, Wing-A, 10th Floor, Flat No. 1002, CTS No. 931, Village: Goregaon, Taluka: Mumbai, District: Mumbai, Maharashtra, Pincode: 400064",
+    "amenities": [],
+    "area_sq_meters": 23.35
+  },
+  "seller": {
+    "name": "Dilip Balasaheb Appa",
+    "age": 60,
+    "gender": "Male",
+    "address": "1002, 10th Floor, Shri Ganesh Apartment, Wing-A, CTS No. 931, Village: Goregaon, Taluka: Mumbai, District: Mumbai, Maharashtra, Pincode: 400064"
+  },
+  "buyers": [
+    {
+      "name": "Santosh Balasaheb Appa",
+      "age": 35,
+      "gender": "Male",
+      "address": "1002, 10th Floor, Shri Ganesh Apartment, Wing-A, CTS No. 931, Village: Goregaon, Taluka: Mumbai, District: Mumbai, Maharashtra, Pincode: 400064"
+    },
+    {
+      "name": "Vaishali Santosh Appa",
+      "age": 30,
+      "gender": "Female",
+      "address": "1002, 10th Floor, Shri Ganesh Apartment, Wing-A, CTS No. 931, Village: Goregaon, Taluka: Mumbai, District: Mumbai, Maharashtra, Pincode: 400064"
+    }
+  ],
+  "valuation_notes": "Details considered for valuation: ---End of Document---"
+}
